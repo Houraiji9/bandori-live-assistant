@@ -2,11 +2,11 @@
 
 Windows 64 位便携版。助手运行在电脑上，可连接 MuMu 模拟器；单曲模式也支持通过 ADB 连接安卓真机。
 
-**[下载 Windows 首装整包](https://github.com/Houraiji9/bandori-live-assistant/releases/latest/download/bandori-friends-full-windows.zip)** · [版本记录与 SHA256](https://github.com/Houraiji9/bandori-live-assistant/releases) · **[Agent 环境适配与故障自查手册](AGENT自查手册.md)**
+**[下载 Windows 自用完整包](https://github.com/Houraiji9/bandori-live-assistant/releases/latest/download/bandori-personal-windows.zip)** · [版本记录与 SHA256](https://github.com/Houraiji9/bandori-live-assistant/releases) · **[Agent 环境适配与故障自查手册](AGENT自查手册.md)**
 
 ## 第一次使用
 
-1. 将整包解压到自己可写的文件夹。双击根目录的 **启动邦多利.cmd**。
+1. 将压缩包解压到自己可写的文件夹，双击 **邦多利自用版.exe**。旧版安装目录根下的 **启动邦多利.cmd** 仍可按原方式使用。
 2. 推荐将模拟器分辨率设为 **1280×720（16:9 横屏，无黑边）**，在「设备」页连接模拟器或安卓真机并选择区服（国服 / 日服）。下次启动可自动连接已记住的模拟器。
 3. 在「谱面」页选择歌曲和难度，首次使用可下载公开谱面。「演出控制」会记住上次的选择。微操方案在「微操方案」页管理，在「演出控制」勾选应用。
 
@@ -15,8 +15,9 @@ Windows 64 位便携版。助手运行在电脑上，可连接 MuMu 模拟器；
 ## 更新与迁移
 
 - **程序内更新**　打开「系统设置 → 程序更新」，检查并下载。校验通过后选「下次启动使用」。在当前演出结束后由你退出，从原来的根目录入口打开新版。
-- **手动更新**　演出结束并退出后，将新版首装整包解压到原安装目录，保留根目录的「本地数据」。请直接覆盖解压，避免将新目录套在旧目录里面。
-- **换电脑**　将整个安装目录一起复制，或先在新电脑解压首装包，再复制自己的「本地数据」。个人设置、微操方案和谱面缓存在该目录中。
+- **手动更新**　演出结束并退出后，将新版自用完整包解压到原安装目录，保留根目录的「本地数据」。请直接覆盖解压，避免将新目录套在旧目录里面。
+- **换电脑**　将整个安装目录一起复制，或先在新电脑解压自用完整包，再复制自己的「本地数据」。个人设置、微操方案和谱面缓存在该目录中。
+- **旧资产名停用**　自 1.0.45 起发布附件统一为 `bandori-personal-windows.zip`（及同名 `.sha256`），旧的 `bandori-friends-*` 不再更新。停留在旧版时请按「手动更新」解压新版。
 
 ## 环境不适配与 Agent 自查
 
