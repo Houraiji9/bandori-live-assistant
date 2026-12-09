@@ -1,0 +1,15 @@
+{
+  "box": [
+    0.4609375,
+    0.31666666666666665,
+    0.5546875,
+    0.4583333333333333
+  ],
+  "reference_size": [
+    1280,
+    720
+  ],
+  "source_image": "验证/自由房EXIST实测/free-easy-20261115T064615/room-free-selected.png",
+  "source_sha256": "64227ed59123e9905e21e2a18b7d8fb363eb0c69701b733e6595720f826b22e3",
+  "template_kind": "observed_center_room_name"
+}

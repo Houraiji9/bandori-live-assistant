@@ -1,0 +1,15 @@
+{
+  "box": [
+    0.4609375,
+    0.31666666666666665,
+    0.5546875,
+    0.4583333333333333
+  ],
+  "reference_size": [
+    1280,
+    720
+  ],
+  "source_image": "verification/1.0.1-public-result/public-after-user-replay-live.png",
+  "source_sha256": "b732c00f0180a82d9fd41284f24e7ab228bf2b0140c060eb85f492e6f7969e3b",
+  "template_kind": "observed_center_room_name"
+}

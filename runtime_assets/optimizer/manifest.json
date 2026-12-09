@@ -1,0 +1,32 @@
+[
+  {
+    "file": "ToolSongOptimizer.83867b14.js",
+    "url": "https://bestdori.com/js/ToolSongOptimizer.83867b14.js",
+    "sha256": "be85084f86d42d81ff0a2d1f521570769c2772a1f1338ed0cf51516a1b99ad3b",
+    "bytes": 160627
+  },
+  {
+    "file": "app.d390adb1.js",
+    "url": "https://bestdori.com/js/app.d390adb1.js",
+    "sha256": "ac84605d7889e53c0144ab7c41e379c174b94b8dc31edae07f3483b8a0610778",
+    "bytes": 176251
+  },
+  {
+    "file": "skills-all.10.json",
+    "url": "https://bestdori.com/api/skills/all.10.json",
+    "sha256": "6a9c4ed3f35b8a6d9ee9cad6d7ba01f0c6d2179c191a985d46c0601a5b79157c",
+    "bytes": 102597
+  },
+  {
+    "file": "cards-all.5.json",
+    "url": "https://bestdori.com/api/cards/all.5.json",
+    "sha256": "788b9134193d01d15d7f8f5de6ad6063755299a26f1516dd490c8aae195d6098",
+    "bytes": 1470437
+  },
+  {
+    "file": "characters-all.2.json",
+    "url": "https://bestdori.com/api/characters/all.2.json",
+    "sha256": "93d45c3aa51379c8d6d5a1b3e3104f8474a1c0d275cc263218039c92d4bde33f",
+    "bytes": 55538
+  }
+]

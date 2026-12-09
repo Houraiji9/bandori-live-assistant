@@ -1,0 +1,86 @@
+{
+  "maabang": "6b5a56a8dc35f0eba121e70e97475424b7fafe00",
+  "maabangdream": "36e02bdf44f854430110a0ad0d646507c21ca32a",
+  "images": {
+    "对邦入口": {
+      "source": "tmp/upstream-maabangdream/resource/image/versus/live_entry.png",
+      "crop": [
+        60,
+        109,
+        172,
+        137
+      ],
+      "source_sha256": "8708838629ae01999e8cbf8c236261860d8c1474bab4eb7907f0cfcc11149520"
+    },
+    "选择房间": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_event.png",
+      "crop": [
+        129,
+        56,
+        228,
+        81
+      ],
+      "source_sha256": "2d97b3ddeedf32360f7ab175afe6405653b96588757b227e776d5178e2276aa4"
+    },
+    "对邦ok": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_event.png",
+      "crop": [
+        1000,
+        632,
+        1066,
+        664
+      ],
+      "source_sha256": "2d97b3ddeedf32360f7ab175afe6405653b96588757b227e776d5178e2276aa4"
+    },
+    "title": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_event.png",
+      "crop": [
+        126,
+        20,
+        217,
+        47
+      ],
+      "source_sha256": "2d97b3ddeedf32360f7ab175afe6405653b96588757b227e776d5178e2276aa4"
+    },
+    "activity-center": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_event.png",
+      "crop": [
+        554,
+        226,
+        754,
+        272
+      ],
+      "source_sha256": "2d97b3ddeedf32360f7ab175afe6405653b96588757b227e776d5178e2276aa4"
+    },
+    "free-center": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_free.png",
+      "crop": [
+        554,
+        226,
+        754,
+        272
+      ],
+      "source_sha256": "be69712191fc01552eebc709f58ed799b591ffd8b24a0788dc03d49f25accf9a"
+    },
+    "activity-side": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_free.png",
+      "crop": [
+        242,
+        280,
+        402,
+        306
+      ],
+      "source_sha256": "be69712191fc01552eebc709f58ed799b591ffd8b24a0788dc03d49f25accf9a"
+    },
+    "free-side": {
+      "source": "tmp/upstream-maabang/tests/fixtures/versus/room_event.png",
+      "crop": [
+        889,
+        279,
+        1049,
+        306
+      ],
+      "source_sha256": "2d97b3ddeedf32360f7ab175afe6405653b96588757b227e776d5178e2276aa4"
+    }
+  }
+}

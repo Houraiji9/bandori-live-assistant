@@ -1,0 +1,50 @@
+{
+  "AutoLiveStorySkipConfirmLarge": {
+    "recognition": "TemplateMatch",
+    "template": "story_skip_confirm_large.png",
+    "roi": [
+      300,
+      180,
+      680,
+      360
+    ],
+    "threshold": 0.9,
+    "action": "DoNothing"
+  },
+  "AutoLiveStorySkipConfirm": {
+    "recognition": "TemplateMatch",
+    "template": "story_skip_confirm.png",
+    "roi": [
+      300,
+      180,
+      680,
+      360
+    ],
+    "threshold": 0.9,
+    "action": "DoNothing"
+  },
+  "AutoLiveStorySkip": {
+    "recognition": "TemplateMatch",
+    "template": "login_story_skip.png",
+    "roi": [
+      500,
+      0,
+      160,
+      115
+    ],
+    "threshold": 0.9,
+    "action": "DoNothing"
+  },
+  "AutoLiveStoryMenu": {
+    "recognition": "TemplateMatch",
+    "template": "login_story_menu.png",
+    "roi": [
+      1080,
+      0,
+      200,
+      125
+    ],
+    "threshold": 0.9,
+    "action": "DoNothing"
+  }
+}

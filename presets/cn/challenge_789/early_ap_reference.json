@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "preset_id": "cn-789-expert-ap-mumu120-delay-24",
+  "calibration": {
+    "parameters": {
+      "song": 789,
+      "difficulty_code": 3,
+      "region_code": 0,
+      "profile_code": 0,
+      "center": 0.5,
+      "gap": 0.1154,
+      "touch_y": 0.821,
+      "detect_y": 0.795,
+      "sensitivity": 0.3,
+      "delay_ms": -24,
+      "tap_hold_ms": 45,
+      "slide_settle_ms": 16,
+      "slide_head_hold_ms": 12,
+      "slide_release_ms": 22,
+      "jitter": 0,
+      "live_sync": 1,
+      "precise_wait": 1
+    },
+    "display": {
+      "width": 1280,
+      "height": 720,
+      "backend": "minitouch",
+      "host_platform": "win32",
+      "refresh_hz": 120,
+      "refresh_tolerance_hz": 0.5,
+      "surfaceflinger_period_ns": 8333333,
+      "primary_refresh_range_hz": [
+        120,
+        120
+      ],
+      "evidence_basis": "owner-confirmed SurfaceFlinger --latency and Android display primary; no device query during packaging"
+    },
+    "window": [
+      4,
+      30
+    ],
+    "observer": "live_sync.LaneROI+_BarTracker/v1",
+    "runs": [
+      {
+        "run_id": 1,
+        "song": 789,
+        "difficulty": "expert",
+        "ap": true,
+        "counts": {
+          "perfect": 880,
+          "great": 0,
+          "good": 0,
+          "bad": 0,
+          "miss": 0
+        },
+        "max_combo": 880,
+        "samples_ms": [
+          [
+            4.8,
+            11.1
+          ],
+          [
+            8.8,
+            2.9
+          ],
+          [
+            12.8,
+            -7.4
+          ],
+          [
+            16.9,
+            3.9
+          ],
+          [
+            20.995,
+            5.6
+          ],
+          [
+            25.337,
+            -37.9
+          ],
+          [
+            30.074,
+            -0.0
+          ],
+          [
+            34.179,
+            14.5
+          ],
+          [
+            38.6,
+            -3.1
+          ],
+          [
+            42.705,
+            -2.8
+          ],
+          [
+            46.968,
+            13.9
+          ],
+          [
+            51.389,
+            15.7
+          ],
+          [
+            55.416,
+            14.6
+          ],
+          [
+            59.442,
+            -5.1
+          ],
+          [
+            63.547,
+            27.6
+          ],
+          [
+            67.732,
+            -15.5
+          ],
+          [
+            71.758,
+            33.9
+          ],
+          [
+            75.863,
+            1.2
+          ],
+          [
+            80.758,
+            3.3
+          ],
+          [
+            85.968,
+            3.9
+          ],
+          [
+            89.995,
+            -0.1
+          ],
+          [
+            94.653,
+            -9.0
+          ],
+          [
+            98.758,
+            -28.6
+          ]
+        ],
+        "result_source": "本地数据/挑战演出/20261114-083836-1794674316858262800/round-001-result.json",
+        "result_sha256": "5e40d7b2d9e7682938e5be7fda3290196a5b986920d0294f4cefb3d04bc02e77",
+        "image_sha256": "161f38ed91f5d49c8e29264a818630bb7b480673adf15dd3eb47f84814f7a0a7",
+        "observation_line_sha256": "c11fadb626a285171e9600ec0836f01f7e8225a185a9289f423e406bd8fd6457"
+      },
+      {
+        "run_id": 2,
+        "song": 789,
+        "difficulty": "expert",
+        "ap": true,
+        "counts": {
+          "perfect": 880,
+          "great": 0,
+          "good": 0,
+          "bad": 0,
+          "miss": 0
+        },
+        "max_combo": 880,
+        "samples_ms": [
+          [
+            4.8,
+            13.6
+          ],
+          [
+            9.2,
+            1.7
+          ],
+          [
+            13.2,
+            -8.6
+          ],
+          [
+            17.4,
+            -3.3
+          ],
+          [
+            21.547,
+            23.0
+          ],
+          [
+            25.653,
+            27.8
+          ],
+          [
+            30.153,
+            20.1
+          ],
+          [
+            34.179,
+            -7.3
+          ],
+          [
+            38.6,
+            -10.8
+          ],
+          [
+            43.179,
+            4.2
+          ],
+          [
+            47.6,
+            22.8
+          ],
+          [
+            51.863,
+            -9.5
+          ],
+          [
+            55.968,
+            35.8
+          ],
+          [
+            60.074,
+            24.4
+          ],
+          [
+            64.179,
+            21.5
+          ],
+          [
+            68.284,
+            37.1
+          ],
+          [
+            72.389,
+            51.5
+          ],
+          [
+            76.495,
+            22.7
+          ],
+          [
+            80.758,
+            2.1
+          ],
+          [
+            85.179,
+            26.4
+          ],
+          [
+            89.205,
+            20.0
+          ],
+          [
+            93.389,
+            14.1
+          ],
+          [
+            97.416,
+            8.9
+          ]
+        ],
+        "result_source": "本地数据/挑战演出/20261114-083836-1794674316858262800/round-002-result.json",
+        "result_sha256": "9073fbb30c05da64ebfc91c81f9ae38d0f695abbf3e23461f5639b2509dde62f",
+        "image_sha256": "fc69185c4adc1cdaea3699358aa255ebb4f10347debc13dc6ac0b19aa149a0dc",
+        "observation_line_sha256": "7e42a2773dd0a4bf624d7566424814bfa881b38d554b2ed1c3cdbfeb6fdbeacc"
+      },
+      {
+        "run_id": 3,
+        "song": 789,
+        "difficulty": "expert",
+        "ap": true,
+        "counts": {
+          "perfect": 880,
+          "great": 0,
+          "good": 0,
+          "bad": 0,
+          "miss": 0
+        },
+        "max_combo": 880,
+        "samples_ms": [
+          [
+            5.6,
+            17.0
+          ],
+          [
+            10.0,
+            -14.0
+          ],
+          [
+            14.2,
+            -20.2
+          ],
+          [
+            18.547,
+            46.9
+          ],
+          [
+            22.811,
+            21.1
+          ],
+          [
+            26.837,
+            -32.1
+          ],
+          [
+            30.863,
+            -14.2
+          ],
+          [
+            34.968,
+            -10.2
+          ],
+          [
+            39.389,
+            34.0
+          ],
+          [
+            43.495,
+            3.3
+          ],
+          [
+            47.6,
+            -33.1
+          ],
+          [
+            51.863,
+            -15.9
+          ],
+          [
+            55.968,
+            -10.7
+          ],
+          [
+            60.074,
+            -1.4
+          ],
+          [
+            64.179,
+            -34.1
+          ],
+          [
+            68.284,
+            -7.6
+          ],
+          [
+            72.389,
+            -1.5
+          ],
+          [
+            76.653,
+            -39.7
+          ],
+          [
+            80.758,
+            -3.4
+          ],
+          [
+            85.179,
+            -12.5
+          ],
+          [
+            89.284,
+            -8.4
+          ],
+          [
+            93.389,
+            24.7
+          ],
+          [
+            97.416,
+            -10.8
+          ]
+        ],
+        "result_source": "本地数据/挑战演出/20261114-083836-1794674316858262800/round-003-result.json",
+        "result_sha256": "baa0b5a2ad0bfbbd4d2fd1067fe6264f902b7634a972569569db162629f045b6",
+        "image_sha256": "c4bc556164a86c7c4dad666ba6ef6d5d16a2c077970948042c9f85e68cb8a4ac",
+        "observation_line_sha256": "751c50f85e34dfca55c96a85fbe3edce98ac5dc60c1f307976f4d08cc6dfd1b4"
+      }
+    ]
+  },
+  "calibration_sha256": "ea8b02fd75cef1e48a25904156f2d4c4b80f3be00aae5d01119410a0ebc00b2a",
+  "provenance": {
+    "log_source": "tmp/current-practice/window-083831.log",
+    "log_sha256": "5faa3bb10a0a0767fe5730681f48b3f755774e3dbcf2189f9342cc31ce4c2006",
+    "session_source": "本地数据/挑战演出/20261114-083836-1794674316858262800",
+    "configuration_basis": "owner confirmed unchanged parameters for these three AP runs; saved settings independently read",
+    "sampling_limitation": "23 logged downsampled observations per run, not every tracked onset; no lane labels in portable calibration samples",
+    "statistical_rule": "equal weight per run; median run center; band covers median within-run MAD and rolling three-sample medians; not a universal latency calibration"
+  }
+}

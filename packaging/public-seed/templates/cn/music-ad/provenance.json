@@ -1,0 +1,103 @@
+{
+  "templates": [
+    {
+      "file": "793-raw-title-1.png",
+      "song_id": 793,
+      "title_key": "xv",
+      "source": "G:\\项目\\邦多利脚本\\自用版\\验证\\公开自由房双局\\free-easy-20261115-002827\\round-1-ready-observed.png",
+      "source_sha256": "226355949ca59c08a6ccc21fdba1ec594d67ca4c9837ac4d233e6aa66066252b",
+      "source_box": [
+        102,
+        540,
+        559,
+        578
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    },
+    {
+      "file": "672-raw-title-2.png",
+      "song_id": 672,
+      "title_key": "howlingambition",
+      "source": "G:\\项目\\邦多利脚本\\自用版\\验证\\传说房EXIST实测\\legend-exist-20261115063136\\nav-0019.jpg",
+      "source_sha256": "3ad418020084c42cc08dc66f969ea1364a544806cfa63eeceeb861ed75974216",
+      "source_box": [
+        102,
+        540,
+        559,
+        578
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    },
+    {
+      "file": "184-raw-title-3.png",
+      "song_id": 184,
+      "title_key": "onyourmark",
+      "source": "G:\\项目\\邦多利脚本\\自用版\\验证\\公开自由房双局\\free-easy-photogate-20261115-0056\\nav-0131.jpg",
+      "source_sha256": "b860193510f1b438d453c4003d31ba6acc17d5d8308e8c82ad57a5c8b75aee7f",
+      "source_box": [
+        102,
+        540,
+        559,
+        578
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    },
+    {
+      "file": "14-raw-title-4.png",
+      "song_id": 14,
+      "title_key": "カルマ",
+      "source": "G:\\项目\\邦多利脚本\\自用版\\验证\\自由房不指定歌曲实测\\free-easy-20261115T065156\\replay-frames\\prep-karma-easy.png",
+      "source_sha256": "2079438d96b807b4ba0ab4ada91c6cd61129bbd65df9c257723fc5984c40ad1e",
+      "source_box": [
+        102,
+        540,
+        559,
+        578
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    },
+    {
+      "file": "25-raw-title-5.png",
+      "song_id": 25,
+      "title_key": "キラキラだとか夢だとかsinggirls",
+      "source": "G:\\Agent\\Codex\\工具开发\\协力离线复核-20261115\\novice-easy-20261115-0220\\nav-0128.jpg",
+      "source_sha256": "1761e33a7f72972cf2086b483220b29adb66a3586702be7dc7895af34534e5d9",
+      "source_box": [
+        102,
+        540,
+        559,
+        578
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    },
+    {
+      "file": "595-raw-title-6.png",
+      "song_id": 595,
+      "title_key": "僕は",
+      "source": "G:\\项目\\邦多利脚本\\自用版\\tests\\fixtures\\coop-short-title-20261115\\title-1.png",
+      "source_sha256": "9b20802a792d6638246e1779315b4b625d9b089cea938cf1d5f41782872fe063",
+      "source_box": [
+        0,
+        0,
+        457,
+        38
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    },
+    {
+      "file": "595-raw-title-7.png",
+      "song_id": 595,
+      "title_key": "僕は",
+      "source": "G:\\项目\\邦多利脚本\\自用版\\tests\\fixtures\\coop-short-title-20261115\\title-2.png",
+      "source_sha256": "f164e13e25822b68431b310d5d21a1c28f08ed52e9afea282a159d53fd1a94f9",
+      "source_box": [
+        0,
+        0,
+        457,
+        38
+      ],
+      "derivation": "recorded complete ROI converted to grayscale; no resize, lettering extraction or reconstructed border"
+    }
+  ],
+  "boundary": "captured title ROI only; protected resources untouched"
+}

@@ -1,0 +1,110 @@
+{
+  "source": "Bestdori 素材浏览器（国服 CN）https://bestdori.com/tool/explorer/asset/cn",
+  "downloaded": "2026-11-15",
+  "usage": "游戏素材版权归原作者所有，仅在本机自用程序中显示，不单独分发。",
+  "url_patterns": {
+    "stamp": "https://bestdori.com/assets/cn/stamp/01_rip/stamp_<编号>.png",
+    "band": "https://bestdori.com/assets/cn/band/logo/<编号>_rip/logoL.png"
+  },
+  "stamps": {
+    "go": {
+      "id": "001001",
+      "text": "GO GO!!"
+    },
+    "start": {
+      "id": "001005",
+      "text": "开始了呢—！"
+    },
+    "ready": {
+      "id": "039001",
+      "text": "准备好了吧？"
+    },
+    "welcome": {
+      "id": "033003",
+      "text": "欢迎光临！"
+    },
+    "hello": {
+      "id": "002001",
+      "text": "请多关照♪"
+    },
+    "fever": {
+      "id": "016001",
+      "text": "NICE FEVER!"
+    },
+    "excellent": {
+      "id": "035001",
+      "text": "Excellent!"
+    },
+    "perfect": {
+      "id": "037001",
+      "text": "完美！"
+    },
+    "banzai": {
+      "id": "013002",
+      "text": "万岁—！"
+    },
+    "nexttime": {
+      "id": "021004",
+      "text": "下次一定…！"
+    },
+    "emergency": {
+      "id": "009005",
+      "text": "紧急情况！"
+    },
+    "okay": {
+      "id": "024002",
+      "text": "…还好吗？"
+    },
+    "wait": {
+      "id": "023004",
+      "text": "等我一下哦"
+    },
+    "what": {
+      "id": "017005",
+      "text": "什么什么～？"
+    },
+    "witness": {
+      "id": "030003",
+      "text": "证人请出庭"
+    },
+    "seeyou": {
+      "id": "037002",
+      "text": "待会见～！"
+    },
+    "thanks": {
+      "id": "007001",
+      "text": "多～谢～啦～"
+    },
+    "support": {
+      "id": "032003",
+      "text": "我来支援你！"
+    },
+    "cheer": {
+      "id": "010001",
+      "text": "加油！"
+    },
+    "unstoppable": {
+      "id": "035002",
+      "text": "Unstoppable!"
+    },
+    "right": {
+      "id": "005005",
+      "text": "对吧？"
+    },
+    "heartbeat": {
+      "id": "032001",
+      "text": "心跳加速"
+    }
+  },
+  "bands": {
+    "001": "Poppin'Party",
+    "002": "Afterglow",
+    "003": "Hello, Happy World!",
+    "004": "Pastel＊Palettes",
+    "005": "Roselia",
+    "006": "Glitter*Green",
+    "018": "RAISE A SUILEN",
+    "021": "Morfonica",
+    "045": "MyGO!!!!!"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "resolution": [
+    1280,
+    720
+  ],
+  "song": 789,
+  "difficulty": "expert",
+  "cost": 200,
+  "templates": {
+    "header": {
+      "box": [
+        126,
+        22,
+        219,
+        47
+      ],
+      "file": "header.png",
+      "source": "tmp\\current-practice\\team.png",
+      "source_sha256": "3ef06f1204b4a77e5c9eabb7e2f05015a320c68ded19829ece05bf9078903a99",
+      "threshold": 0.95
+    },
+    "selection_song": {
+      "box": [
+        254,
+        330,
+        536,
+        363
+      ],
+      "file": "selection_song.png",
+      "source": "tmp\\current-practice\\challenge_initial.png",
+      "source_sha256": "014a5125124080503e82b9d62d32607ec18f0f126e3f8fa402f16b999cab0788",
+      "threshold": 0.95
+    },
+    "selection_expert": {
+      "box": [
+        1007,
+        501,
+        1094,
+        584
+      ],
+      "file": "selection_expert.png",
+      "source": "tmp\\current-practice\\challenge_initial.png",
+      "source_sha256": "014a5125124080503e82b9d62d32607ec18f0f126e3f8fa402f16b999cab0788",
+      "threshold": 0.95
+    },
+    "selection_confirm": {
+      "box": [
+        1029,
+        626,
+        1116,
+        664
+      ],
+      "file": "selection_confirm.png",
+      "source": "tmp\\current-practice\\challenge_initial.png",
+      "source_sha256": "014a5125124080503e82b9d62d32607ec18f0f126e3f8fa402f16b999cab0788",
+      "threshold": 0.95
+    },
+    "cost_title": {
+      "box": [
+        394,
+        59,
+        720,
+        94
+      ],
+      "file": "cost_title.png",
+      "source": "tmp\\current-practice\\cost.png",
+      "source_sha256": "24d5e3210676398362b4c940d1c81621993f80a4a4241e98b4dfa9dcc425ef5a",
+      "threshold": 0.95
+    },
+    "cost_row200": {
+      "box": [
+        499,
+        196,
+        556,
+        232
+      ],
+      "file": "cost_row200.png",
+      "source": "tmp\\current-practice\\cost.png",
+      "source_sha256": "24d5e3210676398362b4c940d1c81621993f80a4a4241e98b4dfa9dcc425ef5a",
+      "threshold": 0.95
+    },
+    "cost_radio200": {
+      "box": [
+        859,
+        196,
+        893,
+        232
+      ],
+      "file": "cost_radio200.png",
+      "source": "tmp\\current-practice\\cost.png",
+      "source_sha256": "24d5e3210676398362b4c940d1c81621993f80a4a4241e98b4dfa9dcc425ef5a",
+      "threshold": 0.95
+    },
+    "cost_confirm": {
+      "box": [
+        721,
+        603,
+        815,
+        638
+      ],
+      "file": "cost_confirm.png",
+      "source": "tmp\\current-practice\\cost.png",
+      "source_sha256": "24d5e3210676398362b4c940d1c81621993f80a4a4241e98b4dfa9dcc425ef5a",
+      "threshold": 0.95
+    },
+    "final_title": {
+      "box": [
+        126,
+        56,
+        239,
+        86
+      ],
+      "file": "final_title.png",
+      "source": "tmp\\current-practice\\team.png",
+      "source_sha256": "3ef06f1204b4a77e5c9eabb7e2f05015a320c68ded19829ece05bf9078903a99",
+      "threshold": 0.95
+    },
+    "final_song": {
+      "box": [
+        223,
+        546,
+        533,
+        576
+      ],
+      "file": "final_song.png",
+      "source": "tmp\\current-practice\\team.png",
+      "source_sha256": "3ef06f1204b4a77e5c9eabb7e2f05015a320c68ded19829ece05bf9078903a99",
+      "threshold": 0.95
+    },
+    "final_expert": {
+      "box": [
+        114,
+        562,
+        210,
+        591
+      ],
+      "file": "final_expert.png",
+      "source": "tmp\\current-practice\\team.png",
+      "source_sha256": "3ef06f1204b4a77e5c9eabb7e2f05015a320c68ded19829ece05bf9078903a99",
+      "threshold": 0.95
+    },
+    "final_cost200": {
+      "box": [
+        1015,
+        538,
+        1160,
+        577
+      ],
+      "file": "final_cost200.png",
+      "source": "tmp\\current-practice\\team.png",
+      "source_sha256": "3ef06f1204b4a77e5c9eabb7e2f05015a320c68ded19829ece05bf9078903a99",
+      "threshold": 0.95
+    },
+    "final_start": {
+      "box": [
+        1067,
+        632,
+        1198,
+        666
+      ],
+      "file": "final_start.png",
+      "source": "tmp\\current-practice\\team.png",
+      "source_sha256": "3ef06f1204b4a77e5c9eabb7e2f05015a320c68ded19829ece05bf9078903a99",
+      "threshold": 0.95
+    },
+    "result_header": {
+      "box": [
+        251,
+        5,
+        358,
+        23
+      ],
+      "file": "result_header.png",
+      "source": "tmp\\current-practice\\stable_detail1.png",
+      "source_sha256": "5f6b324076d12138311e8b5d9be40682b7215df3868c16499ea2192166907cb9",
+      "threshold": 0.95
+    },
+    "result_song": {
+      "box": [
+        254,
+        28,
+        612,
+        56
+      ],
+      "file": "result_song.png",
+      "source": "tmp\\current-practice\\stable_detail1.png",
+      "source_sha256": "5f6b324076d12138311e8b5d9be40682b7215df3868c16499ea2192166907cb9",
+      "threshold": 0.95
+    },
+    "result_expert": {
+      "box": [
+        144,
+        29,
+        238,
+        55
+      ],
+      "file": "result_expert.png",
+      "source": "tmp\\current-practice\\stable_detail1.png",
+      "source_sha256": "5f6b324076d12138311e8b5d9be40682b7215df3868c16499ea2192166907cb9",
+      "threshold": 0.95
+    },
+    "result_labels": {
+      "box": [
+        686,
+        284,
+        815,
+        469
+      ],
+      "file": "result_labels.png",
+      "source": "tmp\\current-practice\\stable_detail1.png",
+      "source_sha256": "5f6b324076d12138311e8b5d9be40682b7215df3868c16499ea2192166907cb9",
+      "threshold": 0.95
+    },
+    "result_retry": {
+      "box": [
+        1010,
+        633,
+        1121,
+        669
+      ],
+      "file": "result_retry.png",
+      "source": "tmp\\current-practice\\stable_detail1.png",
+      "source_sha256": "5f6b324076d12138311e8b5d9be40682b7215df3868c16499ea2192166907cb9",
+      "threshold": 0.95
+    },
+    "overview_header": {
+      "box": [
+        251,
+        5,
+        358,
+        23
+      ],
+      "file": "overview_header.png",
+      "source": "tmp\\current-practice\\overview1.png",
+      "source_sha256": "7a3771ffa1260706c97555ed02dbafacbb3599db3841299d137672b0199537b1",
+      "threshold": 0.95
+    },
+    "overview_song": {
+      "box": [
+        254,
+        28,
+        612,
+        56
+      ],
+      "file": "overview_song.png",
+      "source": "tmp\\current-practice\\overview1.png",
+      "source_sha256": "7a3771ffa1260706c97555ed02dbafacbb3599db3841299d137672b0199537b1",
+      "threshold": 0.95
+    },
+    "overview_rewards": {
+      "box": [
+        119,
+        430,
+        239,
+        459
+      ],
+      "file": "overview_rewards.png",
+      "source": "tmp\\current-practice\\overview1.png",
+      "source_sha256": "7a3771ffa1260706c97555ed02dbafacbb3599db3841299d137672b0199537b1",
+      "threshold": 0.95
+    },
+    "overview_details": {
+      "box": [
+        1010,
+        633,
+        1121,
+        669
+      ],
+      "file": "overview_details.png",
+      "source": "tmp\\current-practice\\overview1.png",
+      "source_sha256": "7a3771ffa1260706c97555ed02dbafacbb3599db3841299d137672b0199537b1",
+      "threshold": 0.95
+    },
+    "exp_labels": {
+      "box": [
+        154,
+        102,
+        251,
+        227
+      ],
+      "file": "exp_labels.png",
+      "source": "tmp\\current-practice\\exp.png",
+      "source_sha256": "fcc3dd81ea6716f4b83ff68bed8a972deb82bb471c83119492e713cb873966eb",
+      "threshold": 0.95
+    },
+    "exp_next": {
+      "box": [
+        1010,
+        633,
+        1121,
+        669
+      ],
+      "file": "exp_next.png",
+      "source": "tmp\\current-practice\\exp.png",
+      "source_sha256": "fcc3dd81ea6716f4b83ff68bed8a972deb82bb471c83119492e713cb873966eb",
+      "threshold": 0.95
+    },
+    "points_labels": {
+      "box": [
+        119,
+        299,
+        268,
+        403
+      ],
+      "file": "points_labels.png",
+      "source": "tmp\\current-practice\\points.png",
+      "source_sha256": "efb80c043d4484fd4a01d8ec4a08d6ad64c7f4ec32ec951cb3993368cb06e423",
+      "threshold": 0.95
+    },
+    "points_retry": {
+      "box": [
+        752,
+        629,
+        879,
+        665
+      ],
+      "file": "points_retry.png",
+      "source": "tmp\\current-practice\\points.png",
+      "source_sha256": "efb80c043d4484fd4a01d8ec4a08d6ad64c7f4ec32ec951cb3993368cb06e423",
+      "threshold": 0.95
+    }
+  },
+  "expected_notes": 880,
+  "result_count_boxes": {
+    "perfect": [
+      856,
+      275,
+      925,
+      318
+    ],
+    "great": [
+      852,
+      321,
+      924,
+      355
+    ],
+    "good": [
+      852,
+      360,
+      924,
+      394
+    ],
+    "bad": [
+      852,
+      399,
+      924,
+      433
+    ],
+    "miss": [
+      852,
+      440,
+      930,
+      475
+    ]
+  },
+  "max_combo_box": [
+    1017,
+    385,
+    1108,
+    422
+  ],
+  "zero_count_glyphs": {
+    "great": {
+      "file": "zero_great.png",
+      "box": [
+        852,
+        321,
+        924,
+        355
+      ],
+      "source": "tmp\\current-practice\\r4read.png",
+      "source_sha256": "f6f3f7d90bfc06576ed9901c1addf451b532bdacd18118de34a8585264341342"
+    },
+    "good": {
+      "file": "zero_good.png",
+      "box": [
+        852,
+        360,
+        924,
+        394
+      ],
+      "source": "tmp\\current-practice\\r4read.png",
+      "source_sha256": "f6f3f7d90bfc06576ed9901c1addf451b532bdacd18118de34a8585264341342"
+    },
+    "bad": {
+      "file": "zero_bad.png",
+      "box": [
+        852,
+        399,
+        924,
+        433
+      ],
+      "source": "tmp\\current-practice\\r4read.png",
+      "source_sha256": "f6f3f7d90bfc06576ed9901c1addf451b532bdacd18118de34a8585264341342"
+    },
+    "miss": {
+      "file": "zero_miss.png",
+      "box": [
+        852,
+        440,
+        930,
+        475
+      ],
+      "source": "tmp\\current-practice\\r4read.png",
+      "source_sha256": "f6f3f7d90bfc06576ed9901c1addf451b532bdacd18118de34a8585264341342"
+    }
+  }
+}

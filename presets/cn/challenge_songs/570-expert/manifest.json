@@ -1,0 +1,946 @@
+{
+  "schema": 1,
+  "resolution": [
+    1280,
+    720
+  ],
+  "song": 570,
+  "difficulty": "expert",
+  "target": {
+    "song_id": 570,
+    "diff": "expert",
+    "title": "第ゼロ感",
+    "level": 25,
+    "expected_notes": 637,
+    "chart_sha256": "51a90adee6c87af31725acef7350e5b1424e1e5af1c4d81cad50ec367deccb46",
+    "chart_path": "G:\\项目\\邦多利脚本\\AutoBangDream\\_internal\\assets\\star\\forassetbundle\\startapp\\musicscore\\musicscore570\\570\\570_dai_zero_kan_expert.ssmc"
+  },
+  "cost": 200,
+  "expected_notes": 637,
+  "templates": {
+    "selection_song": {
+      "box": [
+        282,
+        330,
+        514,
+        363
+      ],
+      "file": "selection_song.png",
+      "threshold": 0.95,
+      "file_sha256": "088fbe0ab79dc8c90cffb3236ed856b5b75628386da8848a6d097d286b915aab",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+        "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+        "page": "selection",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "selection_jacket": {
+      "box": [
+        683,
+        132,
+        998,
+        437
+      ],
+      "file": "selection_jacket.png",
+      "threshold": 0.95,
+      "file_sha256": "0af2fc512f403cdab5b54500cdc5e873c3413c07bace241e18ac9ec650afbb68",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+        "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+        "page": "selection",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "selection_level": {
+      "box": [
+        1207,
+        449,
+        1243,
+        482
+      ],
+      "file": "selection_level.png",
+      "threshold": 0.95,
+      "file_sha256": "23cb6cec7a7bd949bb02478687bb17b3a91cada546d83ac27fad534264feb3dd",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+        "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+        "page": "selection",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "cost_jacket": {
+      "box": [
+        949,
+        135,
+        1002,
+        438
+      ],
+      "file": "cost_jacket.png",
+      "threshold": 0.95,
+      "file_sha256": "48b9d5424d349e312a1a7d66e8521263117b28236f40420a48cba82cb3ddc9c4",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "cost_difficulty": {
+      "box": [
+        1007,
+        501,
+        1094,
+        584
+      ],
+      "file": "cost_difficulty.png",
+      "threshold": 0.95,
+      "file_sha256": "0f5fc16bf8645187f667957b434da0c4f2f5d2fe500e6d9c809c9c345c80851b",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "cost_level": {
+      "box": [
+        1207,
+        449,
+        1243,
+        482
+      ],
+      "file": "cost_level.png",
+      "threshold": 0.95,
+      "file_sha256": "2a52710caeba239ba557aaf773a0da180b21334287e8d35c34f9539f6c85da2b",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "final_song": {
+      "box": [
+        223,
+        546,
+        533,
+        576
+      ],
+      "file": "final_song.png",
+      "threshold": 0.95,
+      "file_sha256": "58375c1787d445bd3429e2fb86d3a3d3c41440be545c04317cca87bc6e199d44",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+        "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+        "page": "final",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "final_expert": {
+      "box": [
+        114,
+        562,
+        210,
+        591
+      ],
+      "file": "final_expert.png",
+      "threshold": 0.95,
+      "file_sha256": "0708b4825e5e18b827a53218b619e710f93467a86c03ed747fef8fe15d773444",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+        "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+        "page": "final",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "final_level": {
+      "box": [
+        223,
+        583,
+        282,
+        610
+      ],
+      "file": "final_level.png",
+      "threshold": 0.95,
+      "file_sha256": "4cb867e4973094888b3ac440605a64ddec476cd8934d0734ba397469fa33d71b",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+        "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+        "page": "final",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "result_song": {
+      "box": [
+        254,
+        28,
+        612,
+        56
+      ],
+      "file": "result_song.png",
+      "threshold": 0.95,
+      "file_sha256": "074a0d45ba730bf89dc22f509ba7a88229a3aa4b63d7296682d3756cf21fa32e",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-stable.png",
+        "sha256": "d395fbe994d24cad6945b559f55af67dad867b1ccbcb3221dbdcc3a4e4f90a73",
+        "page": "result",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "result_expert": {
+      "box": [
+        144,
+        29,
+        238,
+        55
+      ],
+      "file": "result_expert.png",
+      "threshold": 0.95,
+      "file_sha256": "25f2b50ab8739789c05349ada5b6a3048671ca2e7d534bb068cd337f20291915",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-stable.png",
+        "sha256": "d395fbe994d24cad6945b559f55af67dad867b1ccbcb3221dbdcc3a4e4f90a73",
+        "page": "result",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "overview_song": {
+      "box": [
+        254,
+        28,
+        612,
+        56
+      ],
+      "file": "overview_song.png",
+      "threshold": 0.95,
+      "file_sha256": "074a0d45ba730bf89dc22f509ba7a88229a3aa4b63d7296682d3756cf21fa32e",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-overview.png",
+        "sha256": "6a6acb16b9ac39f197ab55fec9f132336e92b4d4d47af53161d6bc6b1d5c53ee",
+        "page": "overview",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "target-specific"
+    },
+    "header": {
+      "box": [
+        126,
+        22,
+        219,
+        47
+      ],
+      "file": "header.png",
+      "threshold": 0.95,
+      "file_sha256": "d959ba5d70f8cc56b559365dcc9c9ade7de2d638decf0b5f55c880652ae5ccab",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+        "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+        "page": "selection",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "d959ba5d70f8cc56b559365dcc9c9ade7de2d638decf0b5f55c880652ae5ccab",
+      "match_score": 1.0
+    },
+    "selection_expert": {
+      "box": [
+        1007,
+        501,
+        1094,
+        584
+      ],
+      "file": "selection_expert.png",
+      "threshold": 0.95,
+      "file_sha256": "367c9713926e31ca5683c4bc42f5889ee787eba6965965c999443037dead64af",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+        "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+        "page": "selection",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "367c9713926e31ca5683c4bc42f5889ee787eba6965965c999443037dead64af",
+      "match_score": 1.0
+    },
+    "selection_confirm": {
+      "box": [
+        1029,
+        626,
+        1116,
+        664
+      ],
+      "file": "selection_confirm.png",
+      "threshold": 0.95,
+      "file_sha256": "d35d696ab2ef36ecd4b6120101567697bab89ea7b2fe6dbf384e73ed5d0c08c4",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+        "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+        "page": "selection",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "d35d696ab2ef36ecd4b6120101567697bab89ea7b2fe6dbf384e73ed5d0c08c4",
+      "match_score": 1.0
+    },
+    "cost_title": {
+      "box": [
+        394,
+        59,
+        720,
+        94
+      ],
+      "file": "cost_title.png",
+      "threshold": 0.95,
+      "file_sha256": "32b427224cb87b1173312f5f147ae837772f049ad785373ae2346d0fd94fbe96",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "32b427224cb87b1173312f5f147ae837772f049ad785373ae2346d0fd94fbe96",
+      "match_score": 1.0
+    },
+    "cost_row200": {
+      "box": [
+        499,
+        196,
+        556,
+        232
+      ],
+      "file": "cost_row200.png",
+      "threshold": 0.95,
+      "file_sha256": "e43e86b80116ec2355af56caaefd3103f69a20a9a3972ad9e010ea1891cb936c",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "e43e86b80116ec2355af56caaefd3103f69a20a9a3972ad9e010ea1891cb936c",
+      "match_score": 1.0
+    },
+    "cost_radio200": {
+      "box": [
+        859,
+        196,
+        893,
+        232
+      ],
+      "file": "cost_radio200.png",
+      "threshold": 0.95,
+      "file_sha256": "45ee2f14803f2440ae9e3e555123802c64138f8df8bceb8c26aa25e1372348e6",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "45ee2f14803f2440ae9e3e555123802c64138f8df8bceb8c26aa25e1372348e6",
+      "match_score": 1.0
+    },
+    "cost_confirm": {
+      "box": [
+        721,
+        603,
+        815,
+        638
+      ],
+      "file": "cost_confirm.png",
+      "threshold": 0.95,
+      "file_sha256": "3c7244fe2037770a3713506f7bba0fd46cc24ec44ae0710bfc1c21c736d3598d",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+        "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+        "page": "cost",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "3c7244fe2037770a3713506f7bba0fd46cc24ec44ae0710bfc1c21c736d3598d",
+      "match_score": 1.0
+    },
+    "final_title": {
+      "box": [
+        126,
+        56,
+        239,
+        86
+      ],
+      "file": "final_title.png",
+      "threshold": 0.95,
+      "file_sha256": "b8d4f04179991399bd92033c0922e483c61d4d0748952a05d40aef994b387527",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+        "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+        "page": "final",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "b8d4f04179991399bd92033c0922e483c61d4d0748952a05d40aef994b387527",
+      "match_score": 1.0
+    },
+    "final_cost200": {
+      "box": [
+        1015,
+        538,
+        1160,
+        577
+      ],
+      "file": "final_cost200.png",
+      "threshold": 0.95,
+      "file_sha256": "62723e7194a3d46b72fef11debb9f02a25addbd4e6a9a58645b7f78fb53e39b1",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+        "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+        "page": "final",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "62723e7194a3d46b72fef11debb9f02a25addbd4e6a9a58645b7f78fb53e39b1",
+      "match_score": 0.9999983906745911
+    },
+    "final_start": {
+      "box": [
+        1067,
+        632,
+        1198,
+        666
+      ],
+      "file": "final_start.png",
+      "threshold": 0.95,
+      "file_sha256": "7cfdd97e8d11e2378fc04e5282b54868ad51dfc34b8871b82973faddecd2f112",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+        "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+        "page": "final",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "7cfdd97e8d11e2378fc04e5282b54868ad51dfc34b8871b82973faddecd2f112",
+      "match_score": 0.9999993443489075
+    },
+    "result_header": {
+      "box": [
+        251,
+        5,
+        358,
+        23
+      ],
+      "file": "result_header.png",
+      "threshold": 0.95,
+      "file_sha256": "769f8d11f607123e6068877456578b4fa198bcc38b2e52cf386f50d19866f0e5",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-stable.png",
+        "sha256": "d395fbe994d24cad6945b559f55af67dad867b1ccbcb3221dbdcc3a4e4f90a73",
+        "page": "result",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "769f8d11f607123e6068877456578b4fa198bcc38b2e52cf386f50d19866f0e5",
+      "match_score": 0.9999977946281433
+    },
+    "result_labels": {
+      "box": [
+        686,
+        284,
+        815,
+        469
+      ],
+      "file": "result_labels.png",
+      "threshold": 0.95,
+      "file_sha256": "93c50a6afbebaf0b60d097855167093c5c79774ec9aadc8ab038c9aa45e661df",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-stable.png",
+        "sha256": "d395fbe994d24cad6945b559f55af67dad867b1ccbcb3221dbdcc3a4e4f90a73",
+        "page": "result",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "93c50a6afbebaf0b60d097855167093c5c79774ec9aadc8ab038c9aa45e661df",
+      "match_score": 1.0
+    },
+    "result_retry": {
+      "box": [
+        1010,
+        633,
+        1121,
+        669
+      ],
+      "file": "result_retry.png",
+      "threshold": 0.95,
+      "file_sha256": "85199ecf670a30a96f232d655c0a160d07b159d5fa6fa612479ca4c9583c592b",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-stable.png",
+        "sha256": "d395fbe994d24cad6945b559f55af67dad867b1ccbcb3221dbdcc3a4e4f90a73",
+        "page": "result",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "85199ecf670a30a96f232d655c0a160d07b159d5fa6fa612479ca4c9583c592b",
+      "match_score": 0.9999986290931702
+    },
+    "overview_header": {
+      "box": [
+        251,
+        5,
+        358,
+        23
+      ],
+      "file": "overview_header.png",
+      "threshold": 0.95,
+      "file_sha256": "1a50e2ea756b0321d3ebd5328bb65b525f405a4a632a912889fdf245e362dbd8",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-overview.png",
+        "sha256": "6a6acb16b9ac39f197ab55fec9f132336e92b4d4d47af53161d6bc6b1d5c53ee",
+        "page": "overview",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "1a50e2ea756b0321d3ebd5328bb65b525f405a4a632a912889fdf245e362dbd8",
+      "match_score": 0.9999977946281433
+    },
+    "overview_rewards": {
+      "box": [
+        119,
+        430,
+        239,
+        459
+      ],
+      "file": "overview_rewards.png",
+      "threshold": 0.95,
+      "file_sha256": "a7634884b9abb3af3b71d6af6086d26160a7171a726dbc03c982a9dcc43b247d",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-overview.png",
+        "sha256": "6a6acb16b9ac39f197ab55fec9f132336e92b4d4d47af53161d6bc6b1d5c53ee",
+        "page": "overview",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "a7634884b9abb3af3b71d6af6086d26160a7171a726dbc03c982a9dcc43b247d",
+      "match_score": 1.0
+    },
+    "overview_details": {
+      "box": [
+        1010,
+        633,
+        1121,
+        669
+      ],
+      "file": "overview_details.png",
+      "threshold": 0.95,
+      "file_sha256": "587fe4089a4c79d6bc2025eb9b78ea3215b59cda08c176773239575ad0873c03",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-overview.png",
+        "sha256": "6a6acb16b9ac39f197ab55fec9f132336e92b4d4d47af53161d6bc6b1d5c53ee",
+        "page": "overview",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "587fe4089a4c79d6bc2025eb9b78ea3215b59cda08c176773239575ad0873c03",
+      "match_score": 0.9999250769615173
+    },
+    "exp_labels": {
+      "box": [
+        154,
+        102,
+        251,
+        227
+      ],
+      "file": "exp_labels.png",
+      "threshold": 0.95,
+      "file_sha256": "48bfca36dc9cfeed38d2f9598f6669fd9ce2df6de1cba3b6c9a13a415617e5dd",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-exp.png",
+        "sha256": "8edd78bb26d57aa12d451a9ff1f37855becc1ba39665faf2f960d44c7cb3884e",
+        "page": "exp",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "48bfca36dc9cfeed38d2f9598f6669fd9ce2df6de1cba3b6c9a13a415617e5dd",
+      "match_score": 1.0
+    },
+    "exp_next": {
+      "box": [
+        1010,
+        633,
+        1121,
+        669
+      ],
+      "file": "exp_next.png",
+      "threshold": 0.95,
+      "file_sha256": "4f640a9bb431ef7942f78ace38a747d04d4aab1df7034cc429a98a92bbe02a1a",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-exp.png",
+        "sha256": "8edd78bb26d57aa12d451a9ff1f37855becc1ba39665faf2f960d44c7cb3884e",
+        "page": "exp",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "4f640a9bb431ef7942f78ace38a747d04d4aab1df7034cc429a98a92bbe02a1a",
+      "match_score": 0.9999987483024597
+    },
+    "points_labels": {
+      "box": [
+        119,
+        299,
+        268,
+        403
+      ],
+      "file": "points_labels.png",
+      "threshold": 0.95,
+      "file_sha256": "327f31087af3a42e88a60b2749634d8cb695b9d6b342f50d5464b4650c7179f6",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-points.png",
+        "sha256": "0a33ac9cb01d0cd6a53779cc9b5883cdb9b2b363b583e035d884cbcd6403e1e0",
+        "page": "points",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "327f31087af3a42e88a60b2749634d8cb695b9d6b342f50d5464b4650c7179f6",
+      "match_score": 1.0
+    },
+    "points_retry": {
+      "box": [
+        752,
+        629,
+        879,
+        665
+      ],
+      "file": "points_retry.png",
+      "threshold": 0.95,
+      "file_sha256": "98d151a05efda5f7ba196a5ac2b3c7c27866de1f5ad372ed322b4fb3dc609877",
+      "source": {
+        "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-points.png",
+        "sha256": "0a33ac9cb01d0cd6a53779cc9b5883cdb9b2b363b583e035d884cbcd6403e1e0",
+        "page": "points",
+        "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+        "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+      },
+      "evidence_kind": "verified-shared",
+      "shared_from_song": 789,
+      "shared_template_sha256": "98d151a05efda5f7ba196a5ac2b3c7c27866de1f5ad372ed322b4fb3dc609877",
+      "match_score": 1.0
+    }
+  },
+  "result_count_boxes": {
+    "perfect": [
+      856,
+      275,
+      925,
+      318
+    ],
+    "great": [
+      852,
+      321,
+      924,
+      355
+    ],
+    "good": [
+      852,
+      360,
+      924,
+      394
+    ],
+    "bad": [
+      852,
+      399,
+      924,
+      433
+    ],
+    "miss": [
+      852,
+      440,
+      930,
+      475
+    ]
+  },
+  "max_combo_box": [
+    1017,
+    385,
+    1108,
+    422
+  ],
+  "zero_count_glyphs": {
+    "good": {
+      "box": [
+        852,
+        360,
+        924,
+        394
+      ],
+      "file": "zero_good.png",
+      "file_sha256": "d87c4f0ad7c02e6402bc05a5a5dad058902606a3eca69d38bc03bceb17e3d78e",
+      "evidence": "explicitly reviewed four-zero field, matched baseline glyph"
+    },
+    "bad": {
+      "box": [
+        852,
+        399,
+        924,
+        433
+      ],
+      "file": "zero_bad.png",
+      "file_sha256": "b6068c18be20a5b944c8a21d02dbd00bc8eda521ea8c0ba3f9bd49edaa7102cf",
+      "evidence": "explicitly reviewed four-zero field, matched baseline glyph"
+    },
+    "great": {
+      "box": [
+        852,
+        321,
+        924,
+        355
+      ],
+      "file": "zero_great.png",
+      "file_sha256": "551c498b92cc59128b533cc911af4cef524474d313658b858fa8c147078f8689",
+      "evidence": "Verified complete four-zero glyph on this song result",
+      "source": "验证/第ゼロ感校时/20261114-095701/result.png",
+      "source_sha256": "a11bf76d8b96d0ad5569cd91c126a6d6d77a811f3fcf23631e87fd8a91680c2a"
+    },
+    "miss": {
+      "box": [
+        852,
+        440,
+        930,
+        475
+      ],
+      "file": "zero_miss.png",
+      "file_sha256": "68cc7c40e57e90ebee8334a5fd401f92457de9b445c3dc7931eecacf5666bc08",
+      "evidence": "Verified complete four-zero glyph on this song result",
+      "source": "tmp/current-practice/570-check-2.png",
+      "source_sha256": "320af413d092573946fcb59c43d3186bd821b9403683fcc2082faa72ca6e8f00"
+    }
+  },
+  "enabled_pages": [
+    "selection",
+    "final",
+    "result",
+    "overview",
+    "exp",
+    "points"
+  ],
+  "reviewed_frames": [
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-selection.png",
+      "sha256": "60ad2bd44d93d6cea44449aaf7879c39c47c85c2c263a0d67034eb7d2ca72ac9",
+      "page": "selection",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    },
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-cost.png",
+      "sha256": "04bcf0e24d52337f4dcc902dba464e1ad48c91ad5ee2e43d38e28193a62ac4d9",
+      "page": "cost",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    },
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-final.png",
+      "sha256": "ca377e4ce2d29bd9cf727fc98dc5f228ca16a6ff0af5d62c3a7ddb456504030a",
+      "page": "final",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    },
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-stable.png",
+      "sha256": "d395fbe994d24cad6945b559f55af67dad867b1ccbcb3221dbdcc3a4e4f90a73",
+      "page": "result",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    },
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-overview.png",
+      "sha256": "6a6acb16b9ac39f197ab55fec9f132336e92b4d4d47af53161d6bc6b1d5c53ee",
+      "page": "overview",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    },
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-exp.png",
+      "sha256": "8edd78bb26d57aa12d451a9ff1f37855becc1ba39665faf2f960d44c7cb3884e",
+      "page": "exp",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    },
+    {
+      "path": "G:\\项目\\邦多利脚本\\自用版\\tmp\\current-practice\\other2-points.png",
+      "sha256": "0a33ac9cb01d0cd6a53779cc9b5883cdb9b2b363b583e035d884cbcd6403e1e0",
+      "page": "points",
+      "reviewed_by": "主任务逐张人工确认；本代理核对截图",
+      "note": "真实目标曲目、EXPERT/等级及实际页面；只取已出现且可核对的ROI"
+    }
+  ],
+  "unavailable_pages": {
+    "cost": {
+      "missing_keys": [
+        "cost_song"
+      ]
+    }
+  },
+  "shared_estimates": [
+    {
+      "key": "header",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "selection_expert",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "selection_confirm",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "cost_title",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "cost_row200",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "cost_radio200",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "cost_confirm",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "final_title",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "final_cost200",
+      "verified_match_score": 0.9999983906745911,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "final_start",
+      "verified_match_score": 0.9999993443489075,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "result_header",
+      "verified_match_score": 0.9999977946281433,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "result_labels",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "result_retry",
+      "verified_match_score": 0.9999986290931702,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "overview_header",
+      "verified_match_score": 0.9999977946281433,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "overview_rewards",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "overview_details",
+      "verified_match_score": 0.9999250769615173,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "exp_labels",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "exp_next",
+      "verified_match_score": 0.9999987483024597,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "points_labels",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    },
+    {
+      "key": "points_retry",
+      "verified_match_score": 1.0,
+      "not_unseen_page_inference": true
+    }
+  ]
+}

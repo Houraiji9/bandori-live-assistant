@@ -1,0 +1,18 @@
+[
+  {
+    "abi": "x86_64",
+    "source": "https://github.com/MaaXYZ/MaaAgentBinary/blob/main/minitouch/x86_64/minitouch",
+    "download_url": "https://raw.githubusercontent.com/MaaXYZ/MaaAgentBinary/main/minitouch/x86_64/minitouch",
+    "git_blob_sha": "9eeb5e6f25ea086936c8df2c031f8163d0ac3d2c",
+    "sha256": "31aa8eb22f78f3ee4ce47ac7315847009f0e8eefa0f694c6a96d9bcced219013",
+    "bytes": 39016
+  },
+  {
+    "abi": "x86",
+    "source": "https://github.com/MaaXYZ/MaaAgentBinary/blob/main/minitouch/x86/minitouch",
+    "download_url": "https://raw.githubusercontent.com/MaaXYZ/MaaAgentBinary/main/minitouch/x86/minitouch",
+    "git_blob_sha": "8a06b868a229af73e3a7c224dda06e60ab2eaedf",
+    "sha256": "a97aa601a4b11147ca543563e827c2e69c60136ee55c8dfa4ecd420b025ca508",
+    "bytes": 34260
+  }
+]

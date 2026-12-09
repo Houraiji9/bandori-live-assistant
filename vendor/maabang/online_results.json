@@ -1,0 +1,44 @@
+{
+  "LV_RankUp": {
+    "image": "RankUp.png",
+    "roi": [
+      463,
+      92,
+      354,
+      114
+    ],
+    "threshold": 0.85,
+    "point": [
+      640,
+      526
+    ]
+  },
+  "LV_RewardModal": {
+    "image": "RewardModal.png",
+    "roi": [
+      362,
+      68,
+      241,
+      60
+    ],
+    "threshold": 0.85,
+    "point": [
+      640,
+      602
+    ]
+  },
+  "LV_RankReward": {
+    "image": "RankReward.png",
+    "roi": [
+      365,
+      67,
+      290,
+      65
+    ],
+    "threshold": 0.85,
+    "point": [
+      640,
+      602
+    ]
+  }
+}

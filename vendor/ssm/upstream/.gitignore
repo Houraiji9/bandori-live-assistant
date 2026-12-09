@@ -1,0 +1,9 @@
+*.json
+/*.svg
+/assets/
+/data/
+/ssm
+/ssm.exe
+/*.txt
+/scrcpy-server-*
+/*.dll

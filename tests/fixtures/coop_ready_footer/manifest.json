@@ -1,0 +1,95 @@
+{
+  "crop": [
+    0,
+    530,
+    1280,
+    720
+  ],
+  "canvas": [
+    1280,
+    720
+  ],
+  "privacy": "Only lower footer retained. All player names, IDs, portraits, cards, comments and stickers are excluded.",
+  "entries": [
+    {
+      "file": "ready-0258.png",
+      "source_capture": "nav-0258.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "984d4db886dc3f5435cb3f3bf0bb6217576ae38041d687386111b8421fbb63c2",
+      "page": "preparation",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "ready-0259.png",
+      "source_capture": "nav-0259.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "591f6cb1ef17f99499e1ad5e1f23169569a624849a4b10a45fa5488a78c968bc",
+      "page": "preparation",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "ready-0260.png",
+      "source_capture": "nav-0260.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "b58945db0fb345a73c660c214a92268a973686ec0954060f07167bd42ad41b1c",
+      "page": "preparation",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "ready-0267.png",
+      "source_capture": "nav-0267.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "02e432da1046110d120bbde79df6a19e45ecedaddb12499080d971f91c623c97",
+      "page": "preparation",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "ready-0268.png",
+      "source_capture": "nav-0268.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "e1ce412137ab18a82979f40fb5791dc22af010d8a9cc9537fd906657d0686503",
+      "page": "preparation",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "ready-0269.png",
+      "source_capture": "nav-0269.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "98b17eabccd3ea52125cc6fc527fcfb07566b6052d27dbe6e64e50eee8fef19f",
+      "page": "preparation",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "transition.png",
+      "source_capture": "nav-0257.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "07a5edcca8e406bcf8d5d4af14991fb8c70afef0c73660f8a8e055cb630a42d7",
+      "page": "transition",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "download.png",
+      "source_capture": "nav-0270.jpg",
+      "source_run": "novice-easy-reward-fix-20261115",
+      "original_sha256": "ccacac7a37cbb351615556d822ac7dde87d3000d1dd783e171fd520ce68f543f",
+      "page": "download",
+      "original_recruitment_verified": false
+    },
+    {
+      "file": "recruitment-empty.png",
+      "source_capture": "nav-0100.jpg",
+      "source_run": "free-easy-handoff-20261115-0115",
+      "original_sha256": "0aa6784ebf77fe4f4f6c391bb5c681d8bb0f9cda1de0ced1f6dbe4d84519a57d",
+      "page": "recruitment",
+      "original_recruitment_verified": true
+    },
+    {
+      "file": "recruitment-lit.png",
+      "source_capture": "nav-0237.jpg",
+      "source_run": "free-easy-handoff-20261115-0115",
+      "original_sha256": "41419b903c602f53a521cc8c94cf9346023530fe2a58e004d234867c1016dacd",
+      "page": "recruitment",
+      "original_recruitment_verified": true
+    }
+  ]
+}

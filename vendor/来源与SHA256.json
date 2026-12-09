@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "name": "scrcpy-server-v3.3.1",
+      "url": "https://github.com/Genymobile/scrcpy/releases/download/v3.3.1/scrcpy-server-v3.3.1",
+      "bytes": 90788,
+      "sha256": "a0f70b20aa4998fbf658c94118cd6c8dab6abbb0647a3bdab344d70bc1ebcbb8"
+    },
+    {
+      "name": "platform-tools_r36.0.0-win.zip",
+      "url": "https://dl.google.com/android/repository/platform-tools_r36.0.0-win.zip",
+      "bytes": 7138784,
+      "sha256": "12c2841f354e92a0eb2fd7bf6f0f9bf8538abce7bd6b060ac8349d6f6a61107c",
+      "adb_sha256": "1e1c2280b90b3f01ad84cd8df4858b1b1995012814f3ca8893bcc3ba3848edec",
+      "adb_bytes": 6641760
+    }
+  ],
+  "files": {
+    "scrcpy-server-v3.3.1": "a0f70b20aa4998fbf658c94118cd6c8dab6abbb0647a3bdab344d70bc1ebcbb8",
+    "adb\\adb.exe": "1e1c2280b90b3f01ad84cd8df4858b1b1995012814f3ca8893bcc3ba3848edec",
+    "adb\\AdbWinApi.dll": "9a56e72fe1372cb722a80c00b79dcecf2b37165884e470ed05f00c668c0043b0",
+    "adb\\AdbWinUsbApi.dll": "5e77ccb2f25cd3a97553745adf1cd28a5fe8137cf64613b7fef9c6f92ff91f37",
+    "adb\\NOTICE.txt": "b319ee2dc88f5d38b0921b0349bf6f7a1f7b30453ecef2180a74989503d7f704",
+    "adb\\source.properties": "382f8b27c4af692501671a83e725217629c45883cfedeb29a1a3fd8e5b191677"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "box": [
+    0.4609375,
+    0.31666666666666665,
+    0.5546875,
+    0.4583333333333333
+  ],
+  "reference_size": [
+    1280,
+    720
+  ],
+  "source_image": "验证/传说房EXIST实测/legend-exist-20261115063136/room-other-with-legend.png",
+  "source_sha256": "93b8f8337e94a3f2a69de6656388b76b487a002e2449f4ef31acf249dc0f2798",
+  "template_kind": "observed_center_room_name"
+}

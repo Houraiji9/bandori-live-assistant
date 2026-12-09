@@ -1,0 +1,23 @@
+{
+  "upstream_url": "https://github.com/kvarenzn/ssm",
+  "commit": "8682c11e80d58e711332d6f192547fb587438986",
+  "module_version": "v0.3.3-0.20260925115047-8682c11e80d5",
+  "module_sum": "h1:YMklNDTC5Up/BTOOV/3EJ4GHxdqPFmRA99oOry3mlno=",
+  "go_version": "go version go1.27.4 windows/amd64",
+  "go_zip_sha256": "178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e",
+  "go_metadata_url": "https://go.dev/dl/?mode=json",
+  "binary_sha256": "98a22543fbf7a49382cde276f88cf15556fb81412f9d058e3ba8800c4dd7303c",
+  "bridge_sha256": "12e00ffdda45610fd0d1f94d50413518a2ee03194a664acff14e595c9104f7b2",
+  "main_sha256": "4e3b7b4dbb7614fd715e661ceefce3265d7f3df0737f563e54ca9ded0ef7d584",
+  "build_script_sha256": "4ca847bf8e4618eeb92b77e478d8e9a4af993a1dfe4cf4fabb91bc8510c032e0",
+  "build_command": "go build -p 2 -trimpath",
+  "licence": "GPL-3.0-or-later; upstream LICENSE preserved",
+  "config_origin": "pinned upstream main.go:769-775",
+  "limits": [
+    "SSMC does not carry Bestdori directional width; it is not reconstructed",
+    "Isolated SSMC kind7 uses upstream tap semantics; default10ms, not degenerate1ms slide",
+    "Duration/report intervals1..1000ms; finite FlickFactor(0,1], FlickPow[.1,8]; chart time0..86400s",
+    "Upstream GenerateTouchEvent writes res.json; caller isolates this in a temporary CWD",
+    "Graph colouring may rename equivalent pointers between runs; compare gestures modulo pointer names"
+  ]
+}

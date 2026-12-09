@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "用户截图示例 #789 EXPERT（须自行核对队伍）",
+  "song_id": 789,
+  "diff": "expert",
+  "unit": "bestdori_frame_60",
+  "semantics": "bestdori-83867b14-v1",
+  "automatically_enabled": false,
+  "conditions": "截图示例，不代表当前队伍最优；发动次序是计算条件，不保证游戏可控。",
+  "text": "分数 4825759\n乐团总合力 657444\n技能发动次序 4>1>5>2>3>3\n+3.5 @ 105\n-1.5 @ 106\n-3.5 @ 174\n+3.5 @ 298\n+3 @ 299\n-3.5 @ 363\n+2 @ 383\n+1.5 @ 384\n-3.5 @ 448\n+3 @ 563\n-3.5 @ 626\n+3.5 @ 653\n+3 @ 654\n-3.5 @ 718\n-3.5 @ 719\n+0.5 @ 751\n-2 @ 843",
+  "provenance": {
+    "source": "user supplied optimizer screenshot transcribed explicitly",
+    "official_tool": "https://bestdori.com/tool/songoptimizer",
+    "official_bundle": "https://bestdori.com/js/ToolSongOptimizer.83867b14.js",
+    "official_bundle_sha256": "be85084f86d42d81ff0a2d1f521570769c2772a1f1338ed0cf51516a1b99ad3b",
+    "chart_sha256": "89c74f5d4ec64e40662c11c56f3f771fb5109302c06ba38a7175ad032f292e5a",
+    "regression": {
+      "index": 843,
+      "original_seconds": 97.88947368421051,
+      "offset_frames": -2,
+      "applied_seconds": 97.85614035087718
+    }
+  }
+}

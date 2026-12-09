@@ -1,0 +1,160 @@
+{
+  "templates": {
+    "loss_failed_title": {
+      "file": "loss/failed_title.png",
+      "box": [
+        394,
+        235,
+        557,
+        266
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\third-read.png",
+      "source_sha256": "fd57143a83e174e9eae9332deeaa44af9c26da8ffbcd509b3f6bcd4892f29896"
+    },
+    "loss_failed_message": {
+      "file": "loss/failed_message.png",
+      "box": [
+        460,
+        300,
+        821,
+        380
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\third-read.png",
+      "source_sha256": "fd57143a83e174e9eae9332deeaa44af9c26da8ffbcd509b3f6bcd4892f29896"
+    },
+    "loss_failed_exit": {
+      "file": "loss/failed_exit.png",
+      "box": [
+        394,
+        420,
+        624,
+        478
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\third-read.png",
+      "source_sha256": "fd57143a83e174e9eae9332deeaa44af9c26da8ffbcd509b3f6bcd4892f29896"
+    },
+    "loss_failed_continue": {
+      "file": "loss/failed_continue.png",
+      "box": [
+        656,
+        421,
+        884,
+        477
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\third-read.png",
+      "source_sha256": "fd57143a83e174e9eae9332deeaa44af9c26da8ffbcd509b3f6bcd4892f29896"
+    },
+    "loss_confirm_title": {
+      "file": "loss/confirm_title.png",
+      "box": [
+        397,
+        237,
+        459,
+        267
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\loss-exit.png",
+      "source_sha256": "005ba091cd3f0ce586ef0f2c8a6a5aad7c68a3da49715e3176345fb6691a93c1"
+    },
+    "loss_confirm_warning": {
+      "file": "loss/confirm_warning.png",
+      "box": [
+        439,
+        302,
+        840,
+        389
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\loss-exit.png",
+      "source_sha256": "005ba091cd3f0ce586ef0f2c8a6a5aad7c68a3da49715e3176345fb6691a93c1"
+    },
+    "loss_confirm_cancel": {
+      "file": "loss/confirm_cancel.png",
+      "box": [
+        394,
+        421,
+        624,
+        479
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\loss-exit.png",
+      "source_sha256": "005ba091cd3f0ce586ef0f2c8a6a5aad7c68a3da49715e3176345fb6691a93c1"
+    },
+    "loss_confirm_exit": {
+      "file": "loss/confirm_exit.png",
+      "box": [
+        656,
+        421,
+        884,
+        479
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\loss-exit.png",
+      "source_sha256": "005ba091cd3f0ce586ef0f2c8a6a5aad7c68a3da49715e3176345fb6691a93c1"
+    },
+    "loss_home_live": {
+      "file": "loss/home_live.png",
+      "box": [
+        1086,
+        589,
+        1254,
+        699
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\loss-home.png",
+      "source_sha256": "e7b90e7a6fb20f5260ee6bd1be35809db522a36638c04f14f1f173aa67e6ffe1"
+    },
+    "loss_home_nav": {
+      "file": "loss/home_nav.png",
+      "box": [
+        637,
+        615,
+        1066,
+        698
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\loss-home.png",
+      "source_sha256": "e7b90e7a6fb20f5260ee6bd1be35809db522a36638c04f14f1f173aa67e6ffe1"
+    },
+    "loss_menu_title": {
+      "file": "loss/menu_title.png",
+      "box": [
+        128,
+        55,
+        257,
+        85
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\tolive.png",
+      "source_sha256": "b71d47148b35315752c74286924ed9942e66d82e388475ad3d22b811e73c4d6e"
+    },
+    "loss_menu_challenge": {
+      "file": "loss/menu_challenge.png",
+      "box": [
+        706,
+        244,
+        910,
+        343
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\tolive.png",
+      "source_sha256": "b71d47148b35315752c74286924ed9942e66d82e388475ad3d22b811e73c4d6e"
+    },
+    "loss_level28": {
+      "file": "loss/level28.png",
+      "box": [
+        1199,
+        449,
+        1238,
+        479
+      ],
+      "threshold": 0.97,
+      "source": "tmp\\current-practice\\initial.png",
+      "source_sha256": "af8c892ee51e0a860f991360fe225812b45957923cbae0d0a6d701bdb4c2a1b0"
+    }
+  }
+}

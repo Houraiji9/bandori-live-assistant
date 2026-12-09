@@ -1,0 +1,12 @@
+.venv/
+.build-venv/
+dist-*/
+本地数据/
+验证/
+verification/
+tmp/
+packaging/generated/
+__pycache__/
+*.pyc
+*.pyo
+*.log

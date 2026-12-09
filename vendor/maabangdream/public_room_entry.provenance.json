@@ -1,0 +1,11 @@
+{
+  "commit": "36e02bdf44f854430110a0ad0d646507c21ca32a",
+  "source": "tmp\\upstream-maabangdream\\agent\\realtime\\cooperative_action.py",
+  "source_sha256": "5c120fb551c2d72e8f132523315793dab70f0fe2507c94316fc46cb3aa8ba1ec",
+  "unmodified_functions": [
+    "classify_room_tier",
+    "CooperativeLiveFlow.ensure_room_page",
+    "CooperativeLiveFlow.select_normal_room"
+  ],
+  "adapter_contract": "A first observed entered room frame is returned immediately. No post-entry validation captures or input."
+}
