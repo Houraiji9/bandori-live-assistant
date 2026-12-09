@@ -29,4 +29,10 @@ Windows 64 位便携版。助手运行在电脑上，可连接 MuMu 模拟器；
 - **已实机验证**：国服挑战演出 / CP 演出、国服公开协力与车队（含新活动结算弹窗、少人/末段未到 SSS 跳车、赛前临时 AP 与自动补火）、单曲排练与微操方案。
 - **待活动实机验收**：对邦与 5v5 的完整活动现场仍待对应活动开放后验收。
 
+## 源码与二次适配
+
+- 源码分支：[Houraiji9/bandori-live-assistant/tree/source](https://github.com/Houraiji9/bandori-live-assistant/tree/source)
+- 源码 ZIP：[bandori-source-1.0.45.zip](https://github.com/Houraiji9/bandori-live-assistant/releases/latest/download/bandori-source-1.0.45.zip)
+- 运行、目录结构与打包说明见 [SOURCE.md](https://github.com/Houraiji9/bandori-live-assistant/blob/source/SOURCE.md)。源码不含游戏曲绘和约 81 MB 的 Node 运行时，说明中已注明补齐方式。
+
 本项目供个人非商业使用。第三方声明和 SSM 对应源码随版本文件夹提供。
